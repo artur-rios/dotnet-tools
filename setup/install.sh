@@ -23,7 +23,7 @@ find_writable_path_dir(){
   done
   local fb="$HOME/.local/bin"
   mkdir -p "$fb"
-  if ! echo ":$PATH:" | grep -q ":$fb:"; then
+  if [[ ":$PATH:" != *":$fb:"* ]]; then
     if [[ -f "$HOME/.bashrc" ]]; then
       echo "export PATH=\"\$PATH:$fb\"" >> "$HOME/.bashrc"
       log "[INFO] Added $fb to PATH in ~/.bashrc"
