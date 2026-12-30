@@ -11,9 +11,9 @@
 
 checks:
   lint:                                  # ShellCheck (Bash scripts) and PSScriptAnalyzer (PowerShell scripts), both pinned
-    image: mcr.microsoft.com/dotnet/sdk:10.0.404@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb
+    image: mcr.microsoft.com/dotnet/sdk:10.0.405@sha256:20ea3ff66cb468380b277c332b64cf816a385e44179a11f43fbd9385de4b0f60
     run: ci/lint.sh
 
   build:                                 # syntax of every script, then tests/run.ps1's Bash suites (dotnet-tools bash-test-all)
-    image: mcr.microsoft.com/dotnet/sdk:10.0.404@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb
+    image: mcr.microsoft.com/dotnet/sdk:10.0.405@sha256:20ea3ff66cb468380b277c332b64cf816a385e44179a11f43fbd9385de4b0f60
     run: ci/build.sh

@@ -22,7 +22,7 @@ cd "$(dirname "$0")/.."
 export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1
 
 # renovate: datasource=nuget depName=dotnet-reportgenerator-globaltool
-REPORTGENERATOR_VERSION=5.5.11
+REPORTGENERATOR_VERSION=5.6.5
 
 echo "== bash -n"
 for script in dotnet-tools setup/install.sh; do
